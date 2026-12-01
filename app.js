@@ -182,7 +182,8 @@ async function showEvidence() {
     } else {
       const again = await fileCommitment(CALIBRATION.desk, CALIBRATION.title, CALIBRATION.note);
       const match = again.hex === mint.fileCommit ? "Recomputed commitment matches." : "Recomputed commitment does not match. Do not trust this copy.";
-      card.innerHTML = `<p class="kicker">On-chain cell · mode ${mint.mode}</p><p>Id ${mint.id}. Transaction ${mint.tx}.</p><p class="mono">${mint.fileCommit}</p><p>${match} ${mint.status || ""}</p>`;
+      const colorLine = mint.color?.color ? `<p class="mono">public color ${mint.color.color}</p><p>Color transaction ${mint.color.tx}. Block ${mint.color.block}.</p>` : "";
+      card.innerHTML = `<p class="kicker">On-chain cell · mode ${mint.mode}</p><p>Id ${mint.id}. Transaction ${mint.tx}. Block ${mint.block}.</p><p class="mono">${mint.fileCommit}</p><p>${match} ${mint.status || ""}</p>${colorLine}`;
     }
     evidenceBox.replaceChildren(card);
   } catch {

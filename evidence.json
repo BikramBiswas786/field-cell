@@ -26,6 +26,16 @@
     "tx": "1529ff6fef9ade33b4ac8afd58af0b69851e93716c1da6128ebd342e9bec286e",
     "block": 349789,
     "blockHash": "ef97fbfc51823b887bd6fbaa745a2bb8c73b7d457e31edc923a6b72e20182368",
-    "status": "Indexed. Contract state shows id 1, mode 2, and this file commitment. The holder phrase was not published."
+    "status": "Indexed. Contract state shows id 1, mode 2, and this file commitment. The holder phrase was not published.",
+    "color": {
+      "circuit": "mintPublicColor",
+      "color": "cacb5d806f015006c222ccd11acf5be0d5e5e976a1b891535de16ddc35a7699f",
+      "recipient": "mn_addr_preview1432rddluel942jfjq5w2aensphlgy6wmjts5k28j0k2kc776w0kq2fey78",
+      "submit": "00ce313a184b89ce7c7c656c0a393a030935d1569d92d75bd298d70e551d6c9fb8",
+      "tx": "777cafab227be5dee2f905a95c8f704193185ab3ee75132dbe0da81d0f17fd46",
+      "block": 349820,
+      "blockHash": "5f8a490bdb45b0a8bcb37eacecae3db8eb5baf9ad15f03fce7d9d1566f5a4083",
+      "status": "Indexed. publicColor for id 1 is this 32-byte color. One unshielded unit."
+    }
   }
 }

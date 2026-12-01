@@ -10,5 +10,22 @@
   "recordsContract": "77d6ab31f9eedf4163914e13045d08327272f7b5c05c63a019e8956364a51b17",
   "standardDeployTx": "e68fca3db5da473045cea34c6354556bac3f9288fd3d799f87b705e3138377ee",
   "indexer": "https://indexer.preview.midnight.network/api/v4/graphql",
-  "mint": null
+  "mint": {
+    "circuit": "mint",
+    "id": "1",
+    "mode": 2,
+    "desk": "lab",
+    "title": "Calibration",
+    "note": "Northline Assay Field Cell. Calibration note. No specimen and no name.",
+    "fileCommit": "babd63f89c23d3f2e42f0956d992abb2cead5cc1b382c83e1701a1fd551b5427",
+    "generation": "1",
+    "listed": false,
+    "nextIdAfter": "2",
+    "seller": "mn_addr_preview1432rddluel942jfjq5w2aensphlgy6wmjts5k28j0k2kc776w0kq2fey78",
+    "submit": "0058edfb67dac2b8607419081142139e7afcf31dc58881cb75fe871701bd9a16eb",
+    "tx": "1529ff6fef9ade33b4ac8afd58af0b69851e93716c1da6128ebd342e9bec286e",
+    "block": 349789,
+    "blockHash": "ef97fbfc51823b887bd6fbaa745a2bb8c73b7d457e31edc923a6b72e20182368",
+    "status": "Indexed. Contract state shows id 1, mode 2, and this file commitment. The holder phrase was not published."
+  }
 }

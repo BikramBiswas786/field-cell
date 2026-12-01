@@ -1,0 +1,9 @@
+{
+  "name": "field-cell",
+  "private": true,
+  "type": "module",
+  "description": "Third-party data-token desk on the QHT pattern. Midnight Preview only.",
+  "scripts": {
+    "test": "node --test test.mjs"
+  }
+}

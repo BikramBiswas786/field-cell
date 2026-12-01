@@ -1,0 +1,14 @@
+{
+  "app": "Field Cell",
+  "builder": "Northline Assay",
+  "role": "Third-party desk. Not the Q-VITRN repository.",
+  "standard": "QHT",
+  "network": "preview",
+  "notMip": true,
+  "notMainnet": true,
+  "paidContract": "671410eb82d1d8b5207972c0f8831dda380be6b61bb287d56ff93bd040d07006",
+  "recordsContract": "77d6ab31f9eedf4163914e13045d08327272f7b5c05c63a019e8956364a51b17",
+  "standardDeployTx": "e68fca3db5da473045cea34c6354556bac3f9288fd3d799f87b705e3138377ee",
+  "indexer": "https://indexer.preview.midnight.network/api/v4/graphql",
+  "mint": null
+}

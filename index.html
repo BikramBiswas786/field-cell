@@ -1,0 +1,102 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Field Cell — a desk on QHT</title>
+    <meta
+      name="description"
+      content="Third-party data-token desk on the QHT pattern. Midnight Preview only. Not an official standard."
+    />
+    <link rel="icon" href="./favicon.svg" type="image/svg+xml" />
+    <link
+      rel="stylesheet"
+      href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500&family=Newsreader:opsz,wght@6..72,480;6..72,560&display=swap"
+    />
+    <link rel="stylesheet" href="./styles.css" />
+  </head>
+  <body>
+    <main class="wrap">
+      <p class="kicker">Northline Assay · third-party desk</p>
+      <h1>Field Cell</h1>
+      <p class="lede">
+        A research desk that calls the published QHT contract. It does not deploy a second token.
+        The phrase stays in this browser. The ledger stores a commitment and, when asked, one color.
+      </p>
+      <p class="banner">
+        Midnight Preview only. Not an MIP. Not mainnet. Midnight’s own signatures are still classical.
+        This page does not send the phrase anywhere.
+      </p>
+
+      <section class="grid">
+        <article class="card">
+          <p class="kicker">1 · Note</p>
+          <h2>Seal a cell</h2>
+          <label for="desk">Desk</label>
+          <select id="desk"></select>
+          <label for="title">Title</label>
+          <input id="title" maxlength="80" placeholder="Calibration log" />
+          <label for="note">Note — the file itself is not uploaded</label>
+          <textarea id="note" maxlength="2000" placeholder="What the commitment stands for. No specimen, no name."></textarea>
+          <p class="kicker" style="margin-top: 14px">Mode</p>
+          <div id="modes" class="modes"></div>
+          <div class="row">
+            <button class="primary" id="seal" type="button">Make the commitment</button>
+          </div>
+          <p id="commit-out" class="hash" hidden></p>
+        </article>
+
+        <article class="card">
+          <p class="kicker">2 · Holder</p>
+          <h2>32-word paper</h2>
+          <p>
+            This is not a Lace seed. It is the paper the contract’s <span class="mono">ownerSecret</span> witness is derived from.
+          </p>
+          <label for="phrase">Phrase</label>
+          <textarea id="phrase" spellcheck="false" placeholder="Thirty-two words. Generate them here, or paste your own."></textarea>
+          <div class="row">
+            <button id="generate" type="button">Generate 32 words</button>
+            <button id="derive" type="button">Derive witness</button>
+          </div>
+          <p id="phrase-status" class="mono"></p>
+          <p id="witness" class="hash" hidden></p>
+          <p class="warn">Do not paste a wallet recovery phrase. The witness is the holder key. Revealing the full hex gives the cell away.</p>
+        </article>
+
+        <article class="card stack">
+          <p class="kicker">3 · Chain</p>
+          <h2>The same contract</h2>
+          <p>Field Cell calls these addresses. It did not deploy them.</p>
+          <p class="addr" id="paid"></p>
+          <p class="addr" id="records"></p>
+          <div class="row">
+            <button class="primary" id="ask" type="button">Ask the Preview indexer</button>
+          </div>
+          <p id="chain" class="mono"></p>
+          <div id="evidence"></div>
+        </article>
+
+        <article class="card stack">
+          <p class="kicker">Local desk</p>
+          <h2>Cells on this device</h2>
+          <p>Stored in this browser only. Clearing the site deletes them. The chain copy is the commitment, not the note.</p>
+          <div id="desk-list" class="desk"></div>
+        </article>
+      </section>
+
+      <section class="why">
+        <p class="kicker">Why this is a token standard</p>
+        <h2>One calling convention, many desks</h2>
+        <ol>
+          <li>A token standard is the shared shape other programs call: circuit names, domain separators, witness length, and a live address.</li>
+          <li>QHT is that shape on Midnight Preview. <span class="mono">mint</span> stores a file commitment and a holder tag. Modes 2 and 3 can mint one color.</li>
+          <li>A bank, a lab, a newsroom, or a government program changes the note and the phrase. It does not change the strings <span class="mono">qv:dnft:owner-secret:v1:</span> and <span class="mono">qv:dnft:file:v1:</span>.</li>
+          <li>The post-quantum part is the client seal around the file. The ledger does not become post-quantum because a commitment was written.</li>
+          <li>Paid <span class="mono">buy</span> collects tNIGHT on the v2 contract. This desk’s on-chain act is a mint, so a second team can list and buy the same id later.</li>
+        </ol>
+      </section>
+      <footer>Northline Assay built this desk on top of QHT. It is not Midnight, and it is not the Q-VITRN site.</footer>
+    </main>
+    <script type="module" src="./app.js"></script>
+  </body>
+</html>
